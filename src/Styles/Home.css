@@ -1,0 +1,8 @@
+@media (max-width:1300px) {
+    .landing-image {
+        display:flex;
+        justify-content: center;
+        width: 100%;
+        height: auto;
+    }
+}
